@@ -1,0 +1,3 @@
+CFLAGS += -gdwarf-4
+.DEFAULT_GOAL := all
+$(OBJS): makefrag

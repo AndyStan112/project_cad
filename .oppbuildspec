@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<buildspec version="4.0">
+    <dir makemake-options="--deep -o fiveg_scheduler" path="." type="makemake"/>
+</buildspec>

@@ -1,0 +1,16 @@
+/fiveg_scheduler
+/fiveg_scheduler_dbg
+
+# Generated builds, simulation results, and local IDE state
+/Makefile
+/out/
+/results/
+/.settings/
+/.qtenvrc
+*.o
+*.d
+*.exe
+*.sca
+*.vec
+*.vci
+*.elog
